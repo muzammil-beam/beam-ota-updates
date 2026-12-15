@@ -1,9 +1,9 @@
 {
-  "version": 1797351844,
-  "url": "https://github.com/muzammil-beam/beam-ota-updates/releases/download/ota-beam.live.page-ios-3.0.8-1797351844/bundle.zip",
-  "hash": "sha256:697356427e7d266bb950867455228d7fe1b4dda0643a7e498836f9b017f9e9a2",
+  "version": 1797352973,
+  "url": "https://github.com/muzammil-beam/beam-ota-updates/releases/download/ota-beam.live.page-ios-3.0.8-1797352973/bundle.zip",
+  "hash": "sha256:d9938f329e32987976c203fe5e65e0502c63a62f975b85aabdb16698898be095",
   "nativeVersion": "3.0.8",
   "mandatory": false,
-  "publishedAt": "2026-12-15T16:24:12.274Z",
-  "displayVersion": "3.0.8-1418f3e-dirty-1797351844"
+  "publishedAt": "2026-12-15T16:43:04.063Z",
+  "displayVersion": "3.0.8-99782d7-dirty-1797352973"
 }
