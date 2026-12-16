@@ -1,9 +1,9 @@
 {
-  "version": 1797353016,
-  "url": "https://github.com/muzammil-beam/beam-ota-updates/releases/download/ota-beam.live.on-android-3.0.8-1797353016/bundle.zip",
-  "hash": "sha256:1f88511dd0b1764337de5d6bfbd7dec4b14ac5f58ba833170aeacfb6c45212f3",
+  "version": 1797436812,
+  "url": "https://github.com/muzammil-beam/beam-ota-updates/releases/download/ota-beam.live.on-android-3.0.8-1797436812/bundle.zip",
+  "hash": "sha256:727046039d5d3abace74daf89966ac6720e45d0224d8d2502be50401945d3ef6",
   "nativeVersion": "3.0.8",
   "mandatory": false,
-  "publishedAt": "2026-12-15T16:43:43.477Z",
-  "displayVersion": "3.0.8-99782d7-dirty-1797353016"
+  "publishedAt": "2026-12-16T16:00:18.156Z",
+  "displayVersion": "3.0.8-612bcfb-dirty-1797436812"
 }
